@@ -461,6 +461,11 @@
     ]
   },
   {
+    "Name": "NixOS",
+    "Url": "https://nixos.org/download/",
+    "Versions": "26.05.15439.9aa1957a9779"
+  },
+  {
     "Name": "zorinoS",
     "Url": "https://help.zorin.com/docs",
     "Versions": [

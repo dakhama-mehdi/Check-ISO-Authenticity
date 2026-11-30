@@ -386,6 +386,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-minimal-26.05.15439.9aa1957a9779-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.05.15439.9aa1957a9779",
+    "SHA256": "6552e2d24618454b3b551517c0487490496b9dd967c594e81ea70d09442665cb",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "kali-linux-2021.1-installer-netinst-arm64.iso",
     "OS": "Kali",
     "Version": "kali-2021.1",
