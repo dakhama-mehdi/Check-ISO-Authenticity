@@ -1702,3 +1702,15 @@ CentOS    Updated   10-stream/, 9-stream/
 NixOS     NewSource 26.05.15439.9aa1957a9779
 
 
+
+===== 2026-12-02 00:57:25 =====
+
+Name      Status  Versions
+----      ------  --------
+AlmaLinux Updated 10.3, 8.9, 9.9
+Fedora    Updated 42, 43, 44
+FreeBsd   Updated 15.2
+OpenSuse  Updated /16.1
+CentOS    Updated 10-stream/, 9-stream/
+
+
