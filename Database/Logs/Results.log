@@ -21478,3 +21478,439 @@ SHA256     : 4a7049d657ac08b54cfc6321a81aeeb043f562702fcde363037ec15bf0645093
 TrustLevel : Official
 
 
+
+===== 2026-12-03 06:04:04 =====
+
+Name       : Fedora-Workstation-Live-45-1.4.x86_64.iso
+OS         : Fedora_Workstation
+Version    : 45
+SHA256     : 68338c6bfe4f0d64151f2e47efe9f44a8855ad05b460e56b844fb3fa2c9a3beb
+TrustLevel : Official
+
+Name       : Fedora-Server-netinst-x86_64-45-1.4.iso
+OS         : Fedora_Server
+Version    : 45
+SHA256     : a1e916f139a05955b943cf183b020780cca9c399b02b8f5ec4354c9e5c1dff1a
+TrustLevel : Official
+
+Name       : Fedora-Server-dvd-x86_64-45-1.4.iso
+OS         : Fedora_Server
+Version    : 45
+SHA256     : fcc0f623708ddbd7656df152510ba018bad618bfc99879e73809255fb11a48ff
+TrustLevel : Official
+
+Name       : Fedora-KDE-Desktop-Live-45-1.4.x86_64.iso
+OS         : Fedora_KDE
+Version    : 45
+SHA256     : 79703d9f3b21a4f7873f2874ec129d6511cb00a08532d8f9b36daacaa96e97a5
+TrustLevel : Official
+
+Name       : linuxmint-21-mate-64bit.iso
+OS         : Linuxmint
+Version    : 21
+SHA256     : 02a80ca98f82838e14bb02753bd73ee0da996c9cda3f027ae1c0ffb4612c8133
+TrustLevel : Official
+
+Name       : linuxmint-20.2-cinnamon-64bit-edge.iso
+OS         : Linuxmint
+Version    : 20.2
+SHA256     : 034a6eb5e023526014d1b3d86e41ba19bc902a45060862353e7fe3311a8208a0
+TrustLevel : Official
+
+Name       : linuxmint-21.2-cinnamon-64bit.iso
+OS         : Linuxmint
+Version    : 21.2
+SHA256     : 116578dda0e03f1421c214acdd66043b586e7afc7474e0796c150ac164a90a2a
+TrustLevel : Official
+
+Name       : linuxmint-20.1-mate-64bit.iso
+OS         : Linuxmint
+Version    : 20.1
+SHA256     : 12ccfa2494acf761b2f5a3379ed770495d97051c3944571d5ad5e7c50d11c975
+TrustLevel : Official
+
+Name       : linuxmint-20.1-cinnamon-64bit.iso
+OS         : Linuxmint
+Version    : 20.1
+SHA256     : 14f73c93f75e873f4ac70b6cddc83703755c2421135a8fbbfd6ccfeed107e971
+TrustLevel : Official
+
+Name       : linuxmint-22.2-mate-64bit.iso
+OS         : Linuxmint
+Version    : 22.2
+SHA256     : 21f5a5f7be652c60b20ba7996328098b14e979b1ef8bf7f6c9d4a2a579504a65
+TrustLevel : Official
+
+Name       : linuxmint-20.3-mate-64bit.iso
+OS         : Linuxmint
+Version    : 20.3
+SHA256     : 27de0b1e6d743d0efc2c193ec88d56a49941ce3e7d58b03730a4bb1895c25be5
+TrustLevel : Official
+
+Name       : linuxmint-21.1-cinnamon-64bit.iso
+OS         : Linuxmint
+Version    : 21.1
+SHA256     : 2df322f030d8ff4633360930a92d78829d10e515d2f6975b9bdfd1c0de769aca
+TrustLevel : Official
+
+Name       : linuxmint-20-cinnamon-64bit.iso
+OS         : Linuxmint
+Version    : 20
+SHA256     : 2f6ae466ec9b7c6255e997b82f162ae88bfe640a8df16d3e2f495b6281120af9
+TrustLevel : Official
+
+Name       : linuxmint-19.3-xfce-64bit.iso
+OS         : Linuxmint
+Version    : 19.3
+SHA256     : 30c509d062da0f754765b5ecba861486d1f3d6138fdcec6f70f5feb88b72e4ef
+TrustLevel : Official
+
+Name       : linuxmint-21-xfce-64bit.iso
+OS         : Linuxmint
+Version    : 21
+SHA256     : 3ad001dc15cb661c6652ce1d20ecdc85a939fa0b4b9325af5d0c65379cc3b17e
+TrustLevel : Official
+
+Name       : linuxmint-20.2-xfce-64bit.iso
+OS         : Linuxmint
+Version    : 20.2
+SHA256     : 3ade2a59635a071c42e68721cbcd3a43b8e511b22a1c56b16b451448d440c613
+TrustLevel : Official
+
+Name       : linuxmint-20-mate-64bit.iso
+OS         : Linuxmint
+Version    : 20
+SHA256     : 42fd764b3a3544a36d820f4164bb64aa5a6d982073e6d1afdea4853d3858fc98
+TrustLevel : Official
+
+Name       : linuxmint-22.3-xfce-64bit.iso
+OS         : Linuxmint
+Version    : 22.3
+SHA256     : 45a835b5dddaf40e84d776549e0b19b3fbd49673b6cc6434ebddbfcd217df776
+TrustLevel : Official
+
+Name       : linuxmint-21.2-mate-64bit.iso
+OS         : Linuxmint
+Version    : 21.2
+SHA256     : 46b1e171d678d0eba7916ed2b4eecac8993c5e94d3d5a1231ca7d480314f1553
+TrustLevel : Official
+
+Name       : linuxmint-20.3-xfce-64bit.iso
+OS         : Linuxmint
+Version    : 20.3
+SHA256     : 4d37e6a57513d2cdb4a8a993f48a54b18e0d41e86b651326f1101c34460c4719
+TrustLevel : Official
+
+Name       : linuxmint-20.1-xfce-64bit.iso
+OS         : Linuxmint
+Version    : 20.1
+SHA256     : 4f9cc6fa8a2d6fd7ffdf88478812ff994e36470ecfe50761f7efd56e6d3d7018
+TrustLevel : Official
+
+Name       : linuxmint-20.2-cinnamon-64bit.iso
+OS         : Linuxmint
+Version    : 20.2
+SHA256     : 50b833f1f093c029bfb7ba6148c9ce96619c01a83e92f35287983fbd62f26b01
+TrustLevel : Official
+
+Name       : linuxmint-22-xfce-64bit.iso
+OS         : Linuxmint
+Version    : 22
+SHA256     : 55e917b99206187564029476f421b98f5a8a0b6e54c49ff6a4cb39dcfeb4bd80
+TrustLevel : Official
+
+Name       : linuxmint-21.3-cinnamon-64bit.iso
+OS         : Linuxmint
+Version    : 21.3
+SHA256     : 5aa24abbc616807ab754a6a3b586f24460b0c213b6cacb0bf8b9a80b65013ecc
+TrustLevel : Official
+
+Name       : linuxmint-19.3-mate-64bit.iso
+OS         : Linuxmint
+Version    : 19.3
+SHA256     : 610385bd480d4f906774d865761c429bccc522cf9dd62a5928045fac8fa24bf6
+TrustLevel : Official
+
+Name       : linuxmint-22.1-xfce-64bit.iso
+OS         : Linuxmint
+Version    : 22.1
+SHA256     : 6451496af35e6855ffe1454f061993ea9cb884d2b4bc8bf17e7d5925ae2ae86d
+TrustLevel : Official
+
+Name       : linuxmint-20.2-mate-64bit.iso
+OS         : Linuxmint
+Version    : 20.2
+SHA256     : 6b71cbac79931296550187b82021d459174d67ce509d1f2c07a867059d84f4f4
+TrustLevel : Official
+
+Name       : linuxmint-21.1-xfce-64bit.iso
+OS         : Linuxmint
+Version    : 21.1
+SHA256     : 6fea221b5b0272d55de57f3d31498cdf76682f414e60d28131dc428e719efa8b
+TrustLevel : Official
+
+Name       : linuxmint-22.2-cinnamon-64bit.iso
+OS         : Linuxmint
+Version    : 22.2
+SHA256     : 759c9b5a2ad26eb9844b24f7da1696c705ff5fe07924a749f385f435176c2306
+TrustLevel : Official
+
+Name       : linuxmint-22.3-mate-64bit.iso
+OS         : Linuxmint
+Version    : 22.3
+SHA256     : 7609294da613b75eea89bb918292125e9f06418a368136fb190466e15bf8c373
+TrustLevel : Official
+
+Name       : linuxmint-20-xfce-64bit.iso
+OS         : Linuxmint
+Version    : 20
+SHA256     : 761fb276da9746a068f4c8aa42e8d4981f352db92babe0ef8a08713eeb38246f
+TrustLevel : Official
+
+Name       : linuxmint-22-mate-64bit.iso
+OS         : Linuxmint
+Version    : 22
+SHA256     : 78a2438346cfe69a1779b0ac3fc05499f8dc7202959d597dd724a07475bc6930
+TrustLevel : Official
+
+Name       : linuxmint-22-cinnamon-64bit.iso
+OS         : Linuxmint
+Version    : 22
+SHA256     : 7a04b54830004e945c1eda6ed6ec8c57ff4b249de4b331bd021a849694f29b8f
+TrustLevel : Official
+
+Name       : linuxmint-19.3-cinnamon-64bit.iso
+OS         : Linuxmint
+Version    : 19.3
+SHA256     : 7a9e54212433c8547edfd789ac933c91a9bde1a61196fa7977c5357a2c40292d
+TrustLevel : Official
+
+Name       : linuxmint-20.1-cinnamon-64bit-edge.iso
+OS         : Linuxmint
+Version    : 20.1
+SHA256     : 966fead51235cb4f0cd023506d538df1eeecedf1b06971e12eac4b92c862fa2b
+TrustLevel : Official
+
+Name       : linuxmint-19.3-mate-32bit.iso
+OS         : Linuxmint
+Version    : 19.3
+SHA256     : 9d302939a07205383231c2e41f3712b2cea7f1bff0470eed2d16f6c6ef0abc0a
+TrustLevel : Official
+
+Name       : linuxmint-19.3-xfce-32bit.iso
+OS         : Linuxmint
+Version    : 19.3
+SHA256     : 9daafa1d804fd34e5cd42dab919bbe43b7e94eefa2669398dc73b43c6616d206
+TrustLevel : Official
+
+Name       : linuxmint-22.3-cinnamon-64bit.iso
+OS         : Linuxmint
+Version    : 22.3
+SHA256     : a081ab202cfda17f6924128dbd2de8b63518ac0531bcfe3f1a1b88097c459bd4
+TrustLevel : Official
+
+Name       : linuxmint-21.3-cinnamon-64bit-edge.iso
+OS         : Linuxmint
+Version    : 21.3
+SHA256     : ac79f36b82896e74299fa6dd1f40f00648ca2160903fea5d4d138db99fc6ad4e
+TrustLevel : Official
+
+Name       : linuxmint-21.2-cinnamon-64bit-edge.iso
+OS         : Linuxmint
+Version    : 21.2
+SHA256     : b149f7fc4cbbc9f8fb547d50fef3e761a9c918ded55e67c33214997f007b91bd
+TrustLevel : Official
+
+Name       : linuxmint-21.3-xfce-64bit.iso
+OS         : Linuxmint
+Version    : 21.3
+SHA256     : b284afcc298cc6f5da6ab4d483318c453b2074485974b71b16fdfc7256527cb1
+TrustLevel : Official
+
+Name       : linuxmint-20.3-cinnamon-64bit-edge.iso
+OS         : Linuxmint
+Version    : 20.3
+SHA256     : b6b4bbfafdacf9e00f4c674ba237193b40347140917946cff0ede3b10dc6ea55
+TrustLevel : Official
+
+Name       : linuxmint-21.3-mate-64bit.iso
+OS         : Linuxmint
+Version    : 21.3
+SHA256     : c7b0c703476fcf7cfcfc66974b60984f35479fe1f2f054b00bc3c4cb97f37687
+TrustLevel : Official
+
+Name       : linuxmint-22.1-cinnamon-64bit.iso
+OS         : Linuxmint
+Version    : 22.1
+SHA256     : ccf482436df954c0ad6d41123a49fde79352ca71f7a684a97d5e0a0c39d7f39f
+TrustLevel : Official
+
+Name       : linuxmint-22.1-mate-64bit.iso
+OS         : Linuxmint
+Version    : 22.1
+SHA256     : d286306d0f40bd7268f08c523ece5fba87c0369a27a72465a19447e3606c5fa0
+TrustLevel : Official
+
+Name       : linuxmint-22.2-xfce-64bit.iso
+OS         : Linuxmint
+Version    : 22.2
+SHA256     : dea13e523dca28e3aa48d90167a6368c63e1b3251492115417fdbf648551558f
+TrustLevel : Official
+
+Name       : linuxmint-21.2-xfce-64bit.iso
+OS         : Linuxmint
+Version    : 21.2
+SHA256     : e532dca4f28a88e52587a0e1af14236b233d2cec629d9f93e7c92383b4490a55
+TrustLevel : Official
+
+Name       : linuxmint-20.3-cinnamon-64bit.iso
+OS         : Linuxmint
+Version    : 20.3
+SHA256     : e739317677c2261ae746eee5f1f0662aa319ad0eff260d4eb7055d7c79d10952
+TrustLevel : Official
+
+Name       : linuxmint-19.3-cinnamon-32bit.iso
+OS         : Linuxmint
+Version    : 19.3
+SHA256     : f1e0469b220b318151bf5c9515380705ddc5d4f59dd0f1af6e78fea599f05e4a
+TrustLevel : Official
+
+Name       : linuxmint-21-cinnamon-64bit.iso
+OS         : Linuxmint
+Version    : 21
+SHA256     : f524114e4a10fb04ec428af5e8faf7998b18271ea72fbb4b63efe0338957c0f3
+TrustLevel : Official
+
+Name       : linuxmint-21.1-mate-64bit.iso
+OS         : Linuxmint
+Version    : 21.1
+SHA256     : f7fb9c0500e583c46587402578547ea56125e0a054097f9f464a2500830c8b25
+TrustLevel : Official
+
+Name       : archlinux-2026.12.01-x86_64.iso
+OS         : Archlinux
+Version    : 2026.12.01
+SHA256     : f8afaefe7db7f33017f6b510526f565867b4482977c68e8b2d3b6471f274f468
+TrustLevel : Official
+
+Name       : nixos-graphical-26.05.15577.02c2b5b48355-x86_64-linux.iso
+OS         : NixOS
+Version    : 26.05.15577.02c2b5b48355
+SHA256     : 22329ac65e8e0fe4a914b34899e2261fa60cf47a8c25d6ea457dbf55255c1af7
+TrustLevel : Official
+
+Name       : nixos-minimal-26.05.15577.02c2b5b48355-x86_64-linux.iso
+OS         : NixOS
+Version    : 26.05.15577.02c2b5b48355
+SHA256     : dc3a68be3769e0fb098a9a014bf7f5b9e4916d23a478d08bdd8e2a07f8466891
+TrustLevel : Official
+
+Name       : proxmox-ve_9.3-1.iso
+OS         : Proxmox
+Version    : 9.3-1
+SHA256     : cc4fc97b9ac3a5712ad5b665195753571923a18e11f5c2ebb113fdc29a50bd36
+TrustLevel : Official
+
+Name       : proxmox-ve_9.2-1.iso
+OS         : Proxmox
+Version    : 9.2-1
+SHA256     : 4e88fe416df9b527624a175f24c9aa07c714d3332afb1ee3dbf3879573ef2c6c
+TrustLevel : Official
+
+Name       : proxmox-ve_9.1-1.iso
+OS         : Proxmox
+Version    : 9.1-1
+SHA256     : 6d8f5afc78c0c66812d7272cde7c8b98be7eb54401ceb045400db05eb5ae6d22
+TrustLevel : Official
+
+Name       : proxmox-ve_8.4-1.iso
+OS         : Proxmox
+Version    : 8.4-1
+SHA256     : d237d70ca48a9f6eb47f95fd4fd337722c3f69f8106393844d027d28c26523d8
+TrustLevel : Official
+
+Name       : proxmox-ve_7.4-1.iso
+OS         : Proxmox
+Version    : 7.4-1
+SHA256     : 55b672c4b0d2bdcbff9910eea43df3b269aaab3f23e7a1df18b82d92eb995916
+TrustLevel : Official
+
+Name       : proxmox-backup-server_4.2-1.iso
+OS         : Proxmox
+Version    : 4.2-1
+SHA256     : 2fb299deac3929253712c9c3dfc9237edbe70af83c8848467616b771a1d5453e
+TrustLevel : Official
+
+Name       : proxmox-backup-server_4.1-1.iso
+OS         : Proxmox
+Version    : 4.1-1
+SHA256     : 670f0a71ee25e00cc7839bebb3f399594f5257e49a224a91ce517460e7ab171e
+TrustLevel : Official
+
+Name       : proxmox-backup-server_3.4-1.iso
+OS         : Proxmox
+Version    : 3.4-1
+SHA256     : ed4777f570f2589843765fff9e942288ff16a6cc3728655733899188479b7e08
+TrustLevel : Official
+
+Name       : proxmox-backup-server_2.4-1.iso
+OS         : Proxmox
+Version    : 2.4-1
+SHA256     : 721e21a88ae93dba73ca3e4a494b438190acadb99993ec755a19e721a86f0395
+TrustLevel : Official
+
+Name       : proxmox-mail-gateway_9.1-1.iso
+OS         : Proxmox
+Version    : 9.1-1
+SHA256     : 79402f6398c50a76fca66a32c3c0a50da3f71d35c1d7a1bea022e4b1c6c864d6
+TrustLevel : Official
+
+Name       : proxmox-mail-gateway_9.0-1.iso
+OS         : Proxmox
+Version    : 9.0-1
+SHA256     : 23bf1e50bba06f6f850360740c0388462b921b414d2e4f3ea859e5150f498c8e
+TrustLevel : Official
+
+Name       : proxmox-mail-gateway_8.2-1.iso
+OS         : Proxmox
+Version    : 8.2-1
+SHA256     : 2a348db5bf588450d1d47a8746d3713efc390c7fe1fc5ddf379045542999b549
+TrustLevel : Official
+
+Name       : proxmox-mailgateway_7.3-1.iso
+OS         : Proxmox
+Version    : 7.3-1
+SHA256     : 9085684327fc36d8006b7160d34733e916300a0ad6bf498ea83cfb901fc2d9d4
+TrustLevel : Official
+
+Name       : proxmox-datacenter-manager_1.2-1.iso
+OS         : Proxmox
+Version    : 1.2-1
+SHA256     : b55331d46db602e309853ae47b5ff472f1a023bb54cd7d3ae750935d489c3e0d
+TrustLevel : Official
+
+Name       : proxmox-datacenter-manager_1.1-1.iso
+OS         : Proxmox
+Version    : 1.1-1
+SHA256     : 11a55a069ba564220bd986241b57920a83781d40be18d6f2bf7b9b12696ae2cc
+TrustLevel : Official
+
+Name       : proxmox-datacenter-manager_1.0-2.iso
+OS         : Proxmox
+Version    : 1.0-2
+SHA256     : b4b98ed3e8f4dabb1151ebb713d6e7109aeba00d95b88bf65f954dd9ef1e89e1
+TrustLevel : Official
+
+Name       : proxmox-ve_9.3-1-arm64.iso
+OS         : Proxmox
+Version    : 9.3-1-arm64
+SHA256     : a09facb34d2fcc9f5d169a85b55b008784792ac4d6e25901397854251ed0a8de
+TrustLevel : Official
+
+Name       : proxmox-ve_9.2-1-arm64.iso
+OS         : Proxmox
+Version    : 9.2-1-arm64
+SHA256     : b1619dcd1f5b1a6d67d77b59e7e2fa2033174551d1e1b9dc22b2171ec093abbd
+TrustLevel : Official
+
+

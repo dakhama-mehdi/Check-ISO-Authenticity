@@ -1288,6 +1288,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "debian-13.8.0-amd64-netinst.iso",
+    "OS": "Debian",
+    "Version": "13.8.0",
+    "SHA256": "3770c7a54890f7574a68a8b402e553806a81d6bccfb379554caad3a9a857931e",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "debian-7.3.0-amd64-CD-9.iso",
     "OS": "Debian",
     "Version": "7.3.0",
@@ -4193,6 +4200,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "debian-mac-13.8.0-amd64-netinst.iso",
+    "OS": "Debian",
+    "Version": "13.8.0",
+    "SHA256": "b573e209d707a82c19124a16832dd839d478160ce5fdfe0ca0fe1986ea154c03",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "debian-7.2.0-amd64-CD-38.iso",
     "OS": "Debian",
     "Version": "7.2.0",
@@ -4274,6 +4288,13 @@
     "OS": "Debian",
     "Version": "13.3.0",
     "SHA256": "b8a82ed8fa41103cc2fe4509aca0307f4eda98e16a244d9ef029de8018c3ccc6",
+    "TrustLevel": "Official"
+  },
+  {
+    "Name": "debian-edu-13.8.0-amd64-netinst.iso",
+    "OS": "Debian",
+    "Version": "13.7.0",
+    "SHA256": "b8b776f7bf1445b87c349556b2a98993a6cc69ecf8f14ec7ec8f6b775150c27c",
     "TrustLevel": "Official"
   },
   {

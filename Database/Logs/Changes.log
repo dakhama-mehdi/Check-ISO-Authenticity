@@ -1714,3 +1714,15 @@ OpenSuse  Updated /16.1
 CentOS    Updated 10-stream/, 9-stream/
 
 
+
+===== 2026-12-03 06:04:01 =====
+
+Name      Status  Versions
+----      ------  --------
+Fedora    Updated 45
+Linuxmint Updated 19.3, 20, 20.1, 20.2, 20.3, 21, 21.1, 21.2, 21.3, 22, 22.1, 22.2, 22.3
+Archlinux Updated 2026.12.01/
+NixOS     Updated 26.05.15577.02c2b5b48355
+Proxmox   Updated 1.2-1
+
+

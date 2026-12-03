@@ -333,6 +333,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "proxmox-datacenter-manager_1.2-1.iso",
+    "OS": "Proxmox",
+    "Version": "1.2-1",
+    "SHA256": "b55331d46db602e309853ae47b5ff472f1a023bb54cd7d3ae750935d489c3e0d",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "debian-mac-13.8.0-amd64-netinst.iso",
     "OS": "Debian",
     "Version": "13.8.0",

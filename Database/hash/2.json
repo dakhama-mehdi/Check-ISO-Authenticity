@@ -181,6 +181,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-graphical-26.05.15577.02c2b5b48355-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.05.15577.02c2b5b48355",
+    "SHA256": "22329ac65e8e0fe4a914b34899e2261fa60cf47a8c25d6ea457dbf55255c1af7",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "linuxmint-19-cinnamon-32bit.iso",
     "OS": "LinuxMint",
     "Version": "19",

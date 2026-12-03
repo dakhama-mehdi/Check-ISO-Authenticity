@@ -35,6 +35,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-graphical-26.05.14979.94c3211b0ee8-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.05.14979.94c3211b0ee8",
+    "SHA256": "0a61ca7919430bc81481e7a385913da7a2f5d31cec9535f6acaff4982e93f30f",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "nixos-graphical-26.05.9173.6713828a351e-x86_64-linux.iso",
     "OS": "NixOS",
     "Version": "26.05.9173.6713828a351e",
@@ -165,6 +172,13 @@
     "OS": "NixOS",
     "Version": "26.05.11527.2efa67fd26b6",
     "SHA256": "21e71cc2e5b2e8ab320ecdf2d16721d3c7b34f367fe2c3e7967ed1f47c2fcd3c",
+    "TrustLevel": "Official"
+  },
+  {
+    "Name": "nixos-graphical-26.05.15577.02c2b5b48355-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.05.15577.02c2b5b48355",
+    "SHA256": "22329ac65e8e0fe4a914b34899e2261fa60cf47a8c25d6ea457dbf55255c1af7",
     "TrustLevel": "Official"
   },
   {
@@ -378,6 +392,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-minimal-26.05.14979.94c3211b0ee8-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.05.14979.94c3211b0ee8",
+    "SHA256": "54034d71971b8937c8e5d85c252053be1a4e010d613d197ba3587dca7548618e",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "nixos-minimal-26.05.1947.a0374025a863-x86_64-linux.iso",
     "OS": "NixOS",
     "Version": "26.05.1947.a0374025a863",
@@ -441,6 +462,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-minimal-26.05.15439.9aa1957a9779-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.05.15439.9aa1957a9779",
+    "SHA256": "6552e2d24618454b3b551517c0487490496b9dd967c594e81ea70d09442665cb",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "nixos-minimal-26.05.10057.cf9d2fb3e50f-x86_64-linux.iso",
     "OS": "NixOS",
     "Version": "26.05.10057.cf9d2fb3e50f",
@@ -452,6 +480,13 @@
     "OS": "NixOS",
     "Version": "26.05.5984.597283ad8aa0",
     "SHA256": "679516a8093931ec42032918d60d7fb531a796f3f8b2b482460c700d40ea2cc0",
+    "TrustLevel": "Official"
+  },
+  {
+    "Name": "nixos-minimal-26.05.15079.0dc498bfe49b-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.05.15079.0dc498bfe49b",
+    "SHA256": "68a615138a826afb6e09a8055dd6df606309cd72857f686c15256492ce83c1df",
     "TrustLevel": "Official"
   },
   {
@@ -938,6 +973,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-graphical-26.05.15079.0dc498bfe49b-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.05.15079.0dc498bfe49b",
+    "SHA256": "bb1b2b98901132afb995f1a3f99b1a5f2855d2b13d709e3721de847bdef0239d",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "nixos-minimal-26.05.9173.6713828a351e-x86_64-linux.iso",
     "OS": "NixOS",
     "Version": "26.05.9173.6713828a351e",
@@ -1162,6 +1204,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-minimal-26.05.15577.02c2b5b48355-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.05.15577.02c2b5b48355",
+    "SHA256": "dc3a68be3769e0fb098a9a014bf7f5b9e4916d23a478d08bdd8e2a07f8466891",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "nixos-minimal-26.05.11680.6fcc160353f6-x86_64-linux.iso",
     "OS": "NixOS",
     "Version": "26.05.11680.6fcc160353f6",
@@ -1173,6 +1222,13 @@
     "OS": "NixOS",
     "Version": "26.05.13297.fa1373130d5a",
     "SHA256": "dd1d04f74942a536ad4447175a26c30af9a337d4f7a9a069756cb35521c17c92",
+    "TrustLevel": "Official"
+  },
+  {
+    "Name": "nixos-graphical-26.05.15439.9aa1957a9779-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.05.15439.9aa1957a9779",
+    "SHA256": "df843b08817cab983c5264bf928f7656559fd84bf1f5257e6caad25e38e0706b",
     "TrustLevel": "Official"
   },
   {

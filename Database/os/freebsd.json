@@ -54,6 +54,20 @@
     "TrustLevel": "PublicIndex"
   },
   {
+    "Name": "FreeBSD-15.2-RC1-amd64-disc1.iso",
+    "OS": "FreeBsd",
+    "Version": "15.2",
+    "SHA256": "077ac031e6aa221113156651f30214d7752a8287fcf7c63d65be9154d5c0d1a7",
+    "TrustLevel": "Official"
+  },
+  {
+    "Name": "FreeBSD-15.2-RC1-amd64-bootonly.iso",
+    "OS": "FreeBsd",
+    "Version": "15.2",
+    "SHA256": "07e65ff75c8dd584ac8d216411dd2849f7942f3972e13a4935007d61d1ceda86",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "FreeBSD-13.5-STABLE-powerpc-20250605-cda1b2b634ce-259305-bootonly.iso",
     "OS": "FreeBSD",
     "SHA256": "085e9273c363626358a3f8d54426045fbb04b410e254ad29694b300d01180011",
@@ -164,6 +178,13 @@
     "TrustLevel": "PublicIndex"
   },
   {
+    "Name": "FreeBSD-15.2-BETA3-amd64-disc1.iso",
+    "OS": "FreeBsd",
+    "Version": "15.2",
+    "SHA256": "2033fd513dc2c38a898c793409a0234e98c810d916a5eb06376458451959cd85",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "FreeBSD-15.1-RC2-amd64-disc1.iso",
     "OS": "FreeBsd",
     "Version": "15.1",
@@ -267,6 +288,13 @@
     "OS": "FreeBSD",
     "SHA256": "378d6878c55fdb3d7663e03a06f500764ea32f38c54d55ecb3ece122272bb9d2",
     "TrustLevel": "PublicIndex"
+  },
+  {
+    "Name": "FreeBSD-15.2-RC1-amd64-dvd1.iso",
+    "OS": "FreeBsd",
+    "Version": "15.2",
+    "SHA256": "38e2532712229e56c189c448003bc4d5074d1d904dc4982794f69ae0b502cc9d",
+    "TrustLevel": "Official"
   },
   {
     "Name": "FreeBSD-14.3-STABLE-powerpc-20250612-5dbdbff46b08-271653-disc1.iso",
@@ -391,6 +419,13 @@
     "OS": "FreeBSD",
     "SHA256": "4f5581abf384232edf07bda2126114eaaa204178bb39791467067ff2e8fc97f3",
     "TrustLevel": "PublicIndex"
+  },
+  {
+    "Name": "FreeBSD-15.2-BETA3-amd64-dvd1.iso",
+    "OS": "FreeBsd",
+    "Version": "15.2",
+    "SHA256": "51cd277831122f86d49a3884fe1dc0b1ff295ec8d039927fd8e81e560e9c25fe",
+    "TrustLevel": "Official"
   },
   {
     "Name": "FreeBSD-15.1-RC3-amd64-disc1.iso",
@@ -1279,6 +1314,13 @@
     "OS": "FreeBSD",
     "SHA256": "e69aa02a87d9b6187375bcd9766849db946bf5dd5c7cee0ced96cc6e5f0a9927",
     "TrustLevel": "PublicIndex"
+  },
+  {
+    "Name": "FreeBSD-15.2-BETA3-amd64-bootonly.iso",
+    "OS": "FreeBsd",
+    "Version": "15.2",
+    "SHA256": "e7642fe3b29953209daaa49964f6c105446523c0b5f14eda1f4711bc19822673",
+    "TrustLevel": "Official"
   },
   {
     "Name": "FreeBSD-15.0-CURRENT-powerpc-powerpc64-20250612-e6928c33f60c-277883-bootonly.iso",

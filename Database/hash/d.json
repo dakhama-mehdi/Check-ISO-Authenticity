@@ -856,6 +856,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-minimal-26.05.15577.02c2b5b48355-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.05.15577.02c2b5b48355",
+    "SHA256": "dc3a68be3769e0fb098a9a014bf7f5b9e4916d23a478d08bdd8e2a07f8466891",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "ubuntu-10.04-desktop-amd64.iso",
     "OS": "Ubuntu",
     "Version": "10.04.1",

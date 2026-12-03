@@ -511,6 +511,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "archlinux-2026.12.01-x86_64.iso",
+    "OS": "Archlinux",
+    "Version": "2026.12.01",
+    "SHA256": "f8afaefe7db7f33017f6b510526f565867b4482977c68e8b2d3b6471f274f468",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "kali-linux-2023.2a-installer-purple-amd64.iso",
     "OS": "Kali",
     "Version": "kali-2023.2",
