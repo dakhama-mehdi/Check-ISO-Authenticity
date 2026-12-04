@@ -788,6 +788,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-graphical-26.11.937.dd3cfcafd316-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.937.dd3cfcafd316",
+    "SHA256": "0bc0c79a1e5fdad1be92e40f5a159355f40fb4278797b7c6d0d000a8a45fd04d",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "debian-7.2.0-amd64-CD-36.iso",
     "OS": "Debian",
     "Version": "7.2.0",

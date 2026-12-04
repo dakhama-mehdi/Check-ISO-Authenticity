@@ -1726,3 +1726,16 @@ NixOS     Updated 26.05.15577.02c2b5b48355
 Proxmox   Updated 1.2-1
 
 
+
+===== 2026-12-04 14:13:17 =====
+
+Name      Status  Versions
+----      ------  --------
+AlmaLinux Updated 10.3, 8.9, 9.9
+FreeBsd   Updated 15.2
+OpenSuse  Updated /16.1
+CentOS    Updated 10-stream/, 9-stream/
+Parrot    Updated 7.5/
+NixOS     Updated 26.11.937.dd3cfcafd316
+
+

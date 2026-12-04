@@ -344,7 +344,8 @@
       "7.1/",
       "7.2/",
       "7.3/",
-      "7.4/"
+      "7.4/",
+      "7.5/"
     ]
   },
   {
@@ -468,7 +469,7 @@
   {
     "Name": "NixOS",
     "Url": "https://nixos.org/download/",
-    "Versions": "26.05.15577.02c2b5b48355"
+    "Versions": "26.11.937.dd3cfcafd316"
   },
   {
     "Name": "zorinoS",
