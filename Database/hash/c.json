@@ -119,6 +119,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "FreeBSD-15.2-RC2-amd64-bootonly.iso",
+    "OS": "FreeBsd",
+    "Version": "15.2",
+    "SHA256": "c166936d42644b7d71676341777ed396852bbe280d3d9c59bf956c5eb9b4a7e1",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "FreeBSD-13.5-STABLE-powerpc-powerpc64-20250612-47807edf0ac2-259309-disc1.iso",
     "OS": "FreeBSD",
     "SHA256": "c16c6e7a1c6e9f7256840990b9ddb8ae5c58ee165e93aff9f11fa0e91d6cf308",

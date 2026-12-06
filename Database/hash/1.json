@@ -1066,6 +1066,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "FreeBSD-15.2-RC2-amd64-dvd1.iso",
+    "OS": "FreeBsd",
+    "Version": "15.2",
+    "SHA256": "1e9823d404884670389ae8183bb975c78aceb69947cc71faa7b3f9f578b1cd15",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "linuxmint-18.3-mate-64bit.iso",
     "OS": "LinuxMint",
     "Version": "18.3",

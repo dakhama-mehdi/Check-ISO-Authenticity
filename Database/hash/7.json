@@ -1067,6 +1067,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "FreeBSD-15.2-RC2-amd64-disc1.iso",
+    "OS": "FreeBsd",
+    "Version": "15.2",
+    "SHA256": "7dd043e86ffa33a22f77b66a843f165aad4b3ac8dacac1d7d45c1d8a0c8b79c6",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "debian-mac-8.11.1-amd64-netinst.iso",
     "OS": "Debian",
     "Version": "8.11.1",
