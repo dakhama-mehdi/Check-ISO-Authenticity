@@ -367,12 +367,7 @@
   {
     "Name": "Zorin_OS",
     "Url": "https://mirror.math.princeton.edu/pub/zorinos/",
-    "Versions": [
-      "15",
-      "16",
-      "17",
-      "18"
-    ]
+    "Versions": []
   },
   {
     "Name": "Archlinux",
@@ -469,7 +464,7 @@
   {
     "Name": "NixOS",
     "Url": "https://nixos.org/download/",
-    "Versions": "26.11.937.dd3cfcafd316"
+    "Versions": "26.11.1344.c8885d2a398f"
   },
   {
     "Name": "zorinoS",

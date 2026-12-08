@@ -1758,3 +1758,15 @@ Name      Status  Versions
 Linuxmint Updated 19.3, 20, 20.1, 20.2, 20.3, 21, 21.1, 21.2, 21.3, 22, 22.1, 22.2, 22.3
 
 
+
+===== 2026-12-08 17:33:46 =====
+
+Name      Status  Versions
+----      ------  --------
+AlmaLinux Updated 10.3, 8.9, 9.9
+FreeBsd   Updated 15.2
+OpenSuse  Updated /16.1
+CentOS    Updated 10-stream/, 9-stream/
+NixOS     Updated 26.11.1344.c8885d2a398f
+
+

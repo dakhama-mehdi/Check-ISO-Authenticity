@@ -14,6 +14,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-minimal-26.11.1344.c8885d2a398f-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.1344.c8885d2a398f",
+    "SHA256": "406c58e4a74743af7558b64f2c795190c05e62015f253e6b118c97a6b7cf35b2",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "Zorin-OS-18.1-Pro Lite-64-bit.iso",
     "OS": "ZorinOS",
     "Version": "18.1",
