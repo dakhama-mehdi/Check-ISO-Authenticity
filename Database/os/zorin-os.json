@@ -252,6 +252,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "Zorin-OS-18.2-Core-64-bit.iso",
+    "OS": "Zorin_OS",
+    "Version": "18",
+    "SHA256": "af074bb908490b31a9ccb0ae728b77a0928c8b53b35d0a527e772c94b01bbeac",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "Zorin-OS-18.1-Lite-64-bit.iso",
     "OS": "Zorin_OS",
     "Version": "18",
@@ -382,6 +389,13 @@
     "OS": "Zorin_OS",
     "Version": "16",
     "SHA256": "ebf8f35a1dfe8bfb4f15463567b6f5df5924491dfc8c69ad893dfa42b834e1da",
+    "TrustLevel": "Official"
+  },
+  {
+    "Name": "Zorin-OS-18.2-Education-64-bit.iso",
+    "OS": "Zorin_OS",
+    "Version": "18",
+    "SHA256": "f10227c7f8edc97b43a78975e3c88dad66d94ef36bd14bb688a56281015de6ef",
     "TrustLevel": "Official"
   },
   {

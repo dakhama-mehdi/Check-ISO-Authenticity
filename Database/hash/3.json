@@ -132,6 +132,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "Zorin-OS-18.2-Pro-64-bit.iso",
+    "OS": "ZorinOS",
+    "Version": "18.2",
+    "SHA256": "31b07bdb0897d68d8bde35a457bbf6206765a64ca68808e1eec5a8808241b51c",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "CentOS-Stream-9-20260714.1-x86_64-dvd1.iso",
     "OS": "CentOS",
     "Version": "9-stream",

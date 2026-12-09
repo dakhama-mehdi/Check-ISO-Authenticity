@@ -112,6 +112,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-graphical-26.11.1731.4d32be5ef474-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.1731.4d32be5ef474",
+    "SHA256": "20e3a31090df159a8c467634007ae452a10e40638eefd4077b8c44b41f71db3a",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "x86_64-boot-uek.iso",
     "OS": "Oraclelinux",
     "Version": "8.4",

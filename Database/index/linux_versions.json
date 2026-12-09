@@ -367,7 +367,12 @@
   {
     "Name": "Zorin_OS",
     "Url": "https://mirror.math.princeton.edu/pub/zorinos/",
-    "Versions": []
+    "Versions": [
+      "15",
+      "16",
+      "17",
+      "18"
+    ]
   },
   {
     "Name": "Archlinux",
@@ -464,16 +469,12 @@
   {
     "Name": "NixOS",
     "Url": "https://nixos.org/download/",
-    "Versions": "26.11.1344.c8885d2a398f"
+    "Versions": "26.11.1731.4d32be5ef474"
   },
   {
     "Name": "zorinoS",
     "Url": "https://help.zorin.com/docs",
-    "Versions": [
-      "17.3",
-      "17.3-r2",
-      "18.1"
-    ]
+    "Versions": "18.2"
   },
   {
     "Name": "Proxmox",

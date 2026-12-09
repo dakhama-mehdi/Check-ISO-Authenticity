@@ -873,6 +873,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "Zorin-OS-18.2-Lite-64-bit.iso",
+    "OS": "ZorinOS",
+    "Version": "18.2",
+    "SHA256": "6cdc7072ccd3c97ab90e5d98327b1a5002aca53f0af2f5f70ad3aa0621c60210",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "debian-8.11.1-amd64-CD-79.iso",
     "OS": "Debian",
     "Version": "8.11.1",

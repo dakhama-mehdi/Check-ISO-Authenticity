@@ -1278,6 +1278,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "Zorin-OS-18.2-Core-64-bit.iso",
+    "OS": "Zorin_OS",
+    "Version": "18",
+    "SHA256": "af074bb908490b31a9ccb0ae728b77a0928c8b53b35d0a527e772c94b01bbeac",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "nixos-graphical-25.11.11278.b77b3de87756-x86_64-linux.iso",
     "OS": "NixOS",
     "Version": "25.11.11278.b77b3de87756",

@@ -46,6 +46,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "Zorin-OS-18.2-Education-64-bit.iso",
+    "OS": "Zorin_OS",
+    "Version": "18",
+    "SHA256": "f10227c7f8edc97b43a78975e3c88dad66d94ef36bd14bb688a56281015de6ef",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "linuxmint-18.3-kde-64bit.iso",
     "OS": "LinuxMint",
     "Version": "18.3",

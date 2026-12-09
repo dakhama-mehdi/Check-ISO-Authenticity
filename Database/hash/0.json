@@ -452,6 +452,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "Zorin-OS-18.2-Core PA-64-bit.iso",
+    "OS": "ZorinOS",
+    "Version": "18.2",
+    "SHA256": "0606b9b52cabd30aa65650f758de1e9cd34aec91cc5f35e384af3a9dcedc67a2",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "OPNsense-22.7-OpenSSL-nano-amd64.img.bz2",
     "OS": "Opnsense",
     "Version": "22.7",
@@ -743,6 +750,13 @@
     "OS": "Kali",
     "Version": "kali-2023.3",
     "SHA256": "0b0f5560c21bcc1ee2b1fef2d8e21dca99cc6efa938a47108bbba63bec499779",
+    "TrustLevel": "Official"
+  },
+  {
+    "Name": "nixos-minimal-26.11.1731.4d32be5ef474-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.1731.4d32be5ef474",
+    "SHA256": "0b5e6a0e3f12fe67e144a98b8bbc6b0c6ed730c7a93785293e4d0e546a996bab",
     "TrustLevel": "Official"
   },
   {
