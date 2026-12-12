@@ -640,6 +640,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-minimal-26.11.2099.66c57d832198-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.2099.66c57d832198",
+    "SHA256": "494eb1aa1d5489fcaaaa039362c2b67af63a1c3584f077279d26fcba12bd6fbf",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "linuxmint-19-mate-32bit.iso",
     "OS": "LinuxMint",
     "Version": "19",

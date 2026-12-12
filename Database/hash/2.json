@@ -209,6 +209,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "FreeBSD-15.2-RELEASE-amd64-dvd1.iso",
+    "OS": "FreeBsd",
+    "Version": "15.2",
+    "SHA256": "224d357070e6053642c089ac040ec11c0ba7c501851004b3cdb936b0a84ea61a",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "ubuntu-18.04.2-desktop-amd64.iso",
     "OS": "Ubuntu",
     "Version": "18.04.0",
@@ -519,6 +526,13 @@
     "OS": "FreeBsd",
     "Version": "15.1",
     "SHA256": "272b42ede1f04ea2587388fb0dff2363d176639b0cf73421cfffc6e8c546f9c2",
+    "TrustLevel": "Official"
+  },
+  {
+    "Name": "nixos-graphical-26.11.2099.66c57d832198-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.2099.66c57d832198",
+    "SHA256": "27352dc5ecf4850231829263f132f7d307241bfe177e7a9fca6272f4733ffb2b",
     "TrustLevel": "Official"
   },
   {
@@ -929,6 +943,13 @@
     "OS": "NixOS",
     "Version": "26.05.3123.667d5cf1c595",
     "SHA256": "2c7f79092f329cee1d9824f32bafd611670862113edc6b95b6ab79c8bc1d50b3",
+    "TrustLevel": "Official"
+  },
+  {
+    "Name": "FreeBSD-15.2-RELEASE-amd64-bootonly.iso",
+    "OS": "FreeBsd",
+    "Version": "15.2",
+    "SHA256": "2ca5341a068df0be1e5f29fccf558403799693eb7466da22bddceda223bd6415",
     "TrustLevel": "Official"
   },
   {

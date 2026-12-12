@@ -686,6 +686,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "FreeBSD-15.2-RELEASE-amd64-disc1.iso",
+    "OS": "FreeBsd",
+    "Version": "15.2",
+    "SHA256": "ca434b4ab155ac8d68938ef19bcbbda18041dd7b67e3c9ce2ffa5ac2d5185b7a",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "ubuntu-17.04-server-amd64.iso",
     "OS": "Ubuntu",
     "Version": "17.04",
