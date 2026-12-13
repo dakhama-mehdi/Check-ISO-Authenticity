@@ -173,6 +173,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-graphical-26.11.2320.ff8c1669a92f-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.2320.ff8c1669a92f",
+    "SHA256": "43491db9dac69fc606c9526a996001a1f0632b4cdfc37e91dbd9c90f5f069be1",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "kali-linux-2024.4-live-everything-amd64.iso",
     "OS": "Kali",
     "Version": "kali-2024.4",

@@ -858,6 +858,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-minimal-26.11.2320.ff8c1669a92f-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.2320.ff8c1669a92f",
+    "SHA256": "fd87a6fb7e22d7f56a93fca665336feef74d428e08805c61f6f27fb2fb6f4533",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "nixos-minimal-26.05.9440.6aefcda9401b-x86_64-linux.iso",
     "OS": "NixOS",
     "Version": "26.05.9440.6aefcda9401b",

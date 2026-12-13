@@ -205,6 +205,13 @@
     "TrustLevel": "PublicIndex"
   },
   {
+    "Name": "FreeBSD-15.2-RELEASE-amd64-dvd1.iso",
+    "OS": "FreeBsd",
+    "Version": "15.2",
+    "SHA256": "224d357070e6053642c089ac040ec11c0ba7c501851004b3cdb936b0a84ea61a",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "FreeBSD-14.1-RC1-amd64-bootonly.iso",
     "OS": "FreeBSD",
     "SHA256": "238bef4c7771d766dcd20496c17de93196540c621a16e9fdb7d1f3d690d152cb",
@@ -256,6 +263,13 @@
     "OS": "FreeBsd",
     "Version": "12.1",
     "SHA256": "2c2ff1dba6b0e169d7e1a7181473a5869c71ce4cd3e76e512ef12bff43d72b4e",
+    "TrustLevel": "Official"
+  },
+  {
+    "Name": "FreeBSD-15.2-RELEASE-amd64-bootonly.iso",
+    "OS": "FreeBsd",
+    "Version": "15.2",
+    "SHA256": "2ca5341a068df0be1e5f29fccf558403799693eb7466da22bddceda223bd6415",
     "TrustLevel": "Official"
   },
   {
@@ -1156,6 +1170,13 @@
     "OS": "FreeBSD",
     "SHA256": "c9d6656efd6b210f2b1c081190c61b124b398ba54feb3e207dedfb83682f5ef0",
     "TrustLevel": "PublicIndex"
+  },
+  {
+    "Name": "FreeBSD-15.2-RELEASE-amd64-disc1.iso",
+    "OS": "FreeBsd",
+    "Version": "15.2",
+    "SHA256": "ca434b4ab155ac8d68938ef19bcbbda18041dd7b67e3c9ce2ffa5ac2d5185b7a",
+    "TrustLevel": "Official"
   },
   {
     "Name": "FreeBSD-11.4-RELEASE-amd64-bootonly.iso",

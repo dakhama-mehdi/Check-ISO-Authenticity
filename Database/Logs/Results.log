@@ -23064,3 +23064,19 @@ SHA256     : 494eb1aa1d5489fcaaaa039362c2b67af63a1c3584f077279d26fcba12bd6fbf
 TrustLevel : Official
 
 
+
+===== 2026-12-13 20:46:30 =====
+
+Name       : nixos-graphical-26.11.2320.ff8c1669a92f-x86_64-linux.iso
+OS         : NixOS
+Version    : 26.11.2320.ff8c1669a92f
+SHA256     : 43491db9dac69fc606c9526a996001a1f0632b4cdfc37e91dbd9c90f5f069be1
+TrustLevel : Official
+
+Name       : nixos-minimal-26.11.2320.ff8c1669a92f-x86_64-linux.iso
+OS         : NixOS
+Version    : 26.11.2320.ff8c1669a92f
+SHA256     : fd87a6fb7e22d7f56a93fca665336feef74d428e08805c61f6f27fb2fb6f4533
+TrustLevel : Official
+
+
