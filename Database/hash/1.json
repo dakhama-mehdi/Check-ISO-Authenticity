@@ -469,6 +469,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-minimal-26.11.2683.1a164748c5d5-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.2683.1a164748c5d5",
+    "SHA256": "166135d9f23be2d40d6485a9e982b70f93c5e1b9b7e343122c276a4bbf2c723a",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "debian-8.11.0-amd64-CD-1.iso",
     "OS": "Debian",
     "Version": "8.11.0",

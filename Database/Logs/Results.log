@@ -23174,3 +23174,97 @@ SHA256     : 498e5ed882437ff2a400609be443a92f915e86174fd2ff2b92a04477752ab444
 TrustLevel : Official
 
 
+
+===== 2026-12-16 16:37:38 =====
+
+Name       : AlmaLinux-9.9-x86_64-minimal.iso
+OS         : AlmaLinux
+Version    : 9.9
+SHA256     : 0a0929bd4bbad481fe30066278aa66534a1d7a219a39c0495f0d51f82511bfd5
+TrustLevel : Official
+
+Name       : AlmaLinux-10.3-x86_64-minimal.iso
+OS         : AlmaLinux
+Version    : 10.3
+SHA256     : 3fa350594c8b3d8200b5bb4c7bda23a8e05607ea482a06f9cc862f6f477c4965
+TrustLevel : Official
+
+Name       : AlmaLinux-9.9-x86_64-boot.iso
+OS         : AlmaLinux
+Version    : 9.9
+SHA256     : b42da86274caabc56294ab9bc37d1bb8b2298fcf4304dca40c21d4cfb938f651
+TrustLevel : Official
+
+Name       : AlmaLinux-10.3-x86_64-boot.iso
+OS         : AlmaLinux
+Version    : 10.3
+SHA256     : d842df0dca98a3bf79c84cfcce49505ba7a7f56f03dcb02639b8377410154f4d
+TrustLevel : Official
+
+Name       : AlmaLinux-9.9-x86_64-dvd.iso
+OS         : AlmaLinux
+Version    : 9.9
+SHA256     : e591228288e323e1ca8939f07354d547419c384e3ec83ea5206c9cbe93a88478
+TrustLevel : Official
+
+Name       : AlmaLinux-10.3-x86_64-dvd.iso
+OS         : AlmaLinux
+Version    : 10.3
+SHA256     : f74ae9c4a8e7e3e70147534856ea276f71649d16c70b7d3ec80d0905a7b93982
+TrustLevel : Official
+
+Name       : FreeBSD-15.2-RC2-amd64-dvd1.iso
+OS         : FreeBsd
+Version    : 15.2
+SHA256     : 1e9823d404884670389ae8183bb975c78aceb69947cc71faa7b3f9f578b1cd15
+TrustLevel : Official
+
+Name       : FreeBSD-15.2-RELEASE-amd64-dvd1.iso
+OS         : FreeBsd
+Version    : 15.2
+SHA256     : 224d357070e6053642c089ac040ec11c0ba7c501851004b3cdb936b0a84ea61a
+TrustLevel : Official
+
+Name       : FreeBSD-15.2-RELEASE-amd64-bootonly.iso
+OS         : FreeBsd
+Version    : 15.2
+SHA256     : 2ca5341a068df0be1e5f29fccf558403799693eb7466da22bddceda223bd6415
+TrustLevel : Official
+
+Name       : FreeBSD-15.2-RC2-amd64-disc1.iso
+OS         : FreeBsd
+Version    : 15.2
+SHA256     : 7dd043e86ffa33a22f77b66a843f165aad4b3ac8dacac1d7d45c1d8a0c8b79c6
+TrustLevel : Official
+
+Name       : FreeBSD-15.2-RC2-amd64-bootonly.iso
+OS         : FreeBsd
+Version    : 15.2
+SHA256     : c166936d42644b7d71676341777ed396852bbe280d3d9c59bf956c5eb9b4a7e1
+TrustLevel : Official
+
+Name       : FreeBSD-15.2-RELEASE-amd64-disc1.iso
+OS         : FreeBsd
+Version    : 15.2
+SHA256     : ca434b4ab155ac8d68938ef19bcbbda18041dd7b67e3c9ce2ffa5ac2d5185b7a
+TrustLevel : Official
+
+Name       : agama-installer.x86_64-24.0.0-Leap_16.1-Build60.2.iso
+OS         : openSUSE
+Version    : /16.1
+SHA256     : 4a7049d657ac08b54cfc6321a81aeeb043f562702fcde363037ec15bf0645093
+TrustLevel : Official
+
+Name       : nixos-graphical-26.11.2683.1a164748c5d5-x86_64-linux.iso
+OS         : NixOS
+Version    : 26.11.2683.1a164748c5d5
+SHA256     : 026a4bb522194f6e08589ea2b4731c167ab6a57ebf65ba40e759e1d3fd0fccd5
+TrustLevel : Official
+
+Name       : nixos-minimal-26.11.2683.1a164748c5d5-x86_64-linux.iso
+OS         : NixOS
+Version    : 26.11.2683.1a164748c5d5
+SHA256     : 166135d9f23be2d40d6485a9e982b70f93c5e1b9b7e343122c276a4bbf2c723a
+TrustLevel : Official
+
+

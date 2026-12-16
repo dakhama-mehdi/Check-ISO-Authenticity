@@ -195,6 +195,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-graphical-26.11.2683.1a164748c5d5-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.2683.1a164748c5d5",
+    "SHA256": "026a4bb522194f6e08589ea2b4731c167ab6a57ebf65ba40e759e1d3fd0fccd5",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "FreeBSD-15.1-RELEASE-amd64-dvd1.iso",
     "OS": "FreeBsd",
     "Version": "15.1",
