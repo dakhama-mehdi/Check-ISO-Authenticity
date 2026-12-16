@@ -217,6 +217,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-graphical-26.11.2553.58ac2f0e900f-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.2553.58ac2f0e900f",
+    "SHA256": "e35909f5c9ec5915a9e41289d954e32fa27b1ba6b310cc47a63cfadc8e21e961",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "FreeBSD-12.3-RELEASE-amd64-bootonly.iso",
     "OS": "FreeBsd",
     "Version": "12.3",
