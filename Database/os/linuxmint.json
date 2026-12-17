@@ -35,6 +35,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "linuxmint-27-mate-64bit.iso",
+    "OS": "Linuxmint",
+    "Version": "27",
+    "SHA256": "0c15e6846a78485f371829cbe106545bd4fe76f5e7bfffa42323f04c17abbe18",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "linuxmint-17.1-cinnamon-nocodecs-64bit.iso",
     "OS": "LinuxMint",
     "Version": "17.1",
@@ -917,6 +924,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "linuxmint-27-cinnamon-64bit.iso",
+    "OS": "Linuxmint",
+    "Version": "27",
+    "SHA256": "ec7a7bf20016d2fcc571f3ab677a153086d190c2a956fd15d85e822f48aabbec",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "linuxmint-18.3-cinnamon-64bit.iso",
     "OS": "LinuxMint",
     "Version": "18.3",
@@ -984,6 +998,13 @@
     "OS": "LinuxMint",
     "Version": "19",
     "SHA256": "f8164654b7600ced1aa8ef6abee2e56620388b0baa161d7b17699f425223d7c7",
+    "TrustLevel": "Official"
+  },
+  {
+    "Name": "linuxmint-27-xfce-64bit.iso",
+    "OS": "Linuxmint",
+    "Version": "27",
+    "SHA256": "fe25a1fd43be35ca11634d9c4f351900d5dabc31599d89924eada674b9b8ff25",
     "TrustLevel": "Official"
   },
   {

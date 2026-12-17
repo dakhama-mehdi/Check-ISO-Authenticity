@@ -878,6 +878,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "linuxmint-27-cinnamon-64bit.iso",
+    "OS": "Linuxmint",
+    "Version": "27",
+    "SHA256": "ec7a7bf20016d2fcc571f3ab677a153086d190c2a956fd15d85e822f48aabbec",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "archlinux-2026.06.01-x86_64.iso",
     "OS": "Archlinux",
     "Version": "2026.06.01",

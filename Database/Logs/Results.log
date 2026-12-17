@@ -23268,3 +23268,25 @@ SHA256     : 166135d9f23be2d40d6485a9e982b70f93c5e1b9b7e343122c276a4bbf2c723a
 TrustLevel : Official
 
 
+
+===== 2026-12-17 12:14:55 =====
+
+Name       : linuxmint-27-mate-64bit.iso
+OS         : Linuxmint
+Version    : 27
+SHA256     : 0c15e6846a78485f371829cbe106545bd4fe76f5e7bfffa42323f04c17abbe18
+TrustLevel : Official
+
+Name       : linuxmint-27-cinnamon-64bit.iso
+OS         : Linuxmint
+Version    : 27
+SHA256     : ec7a7bf20016d2fcc571f3ab677a153086d190c2a956fd15d85e822f48aabbec
+TrustLevel : Official
+
+Name       : linuxmint-27-xfce-64bit.iso
+OS         : Linuxmint
+Version    : 27
+SHA256     : fe25a1fd43be35ca11634d9c4f351900d5dabc31599d89924eada674b9b8ff25
+TrustLevel : Official
+
+

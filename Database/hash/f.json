@@ -914,6 +914,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "linuxmint-27-xfce-64bit.iso",
+    "OS": "Linuxmint",
+    "Version": "27",
+    "SHA256": "fe25a1fd43be35ca11634d9c4f351900d5dabc31599d89924eada674b9b8ff25",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "nixos-minimal-26.05.11527.2efa67fd26b6-x86_64-linux.iso",
     "OS": "NixOS",
     "Version": "26.05.11527.2efa67fd26b6",

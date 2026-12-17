@@ -823,6 +823,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "linuxmint-27-mate-64bit.iso",
+    "OS": "Linuxmint",
+    "Version": "27",
+    "SHA256": "0c15e6846a78485f371829cbe106545bd4fe76f5e7bfffa42323f04c17abbe18",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "debian-7.2.0-amd64-CD-4.iso",
     "OS": "Debian",
     "Version": "7.2.0",
