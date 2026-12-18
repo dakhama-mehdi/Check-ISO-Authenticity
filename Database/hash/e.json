@@ -789,6 +789,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-minimal-26.11.2936.d33083e70a19-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.2936.d33083e70a19",
+    "SHA256": "ebc594da24955dc96c7caa236c06f639f32a4158a95d8c426d5703b7fb063cd4",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "Fedora-Server-netinst-aarch64-31-1.9.iso",
     "OS": "Fedora",
     "SHA256": "ebf2dfaa31b27106c809015003cfb70773afa794d611555faa4b56d6e53b1aa6",

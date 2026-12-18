@@ -23290,3 +23290,79 @@ SHA256     : fe25a1fd43be35ca11634d9c4f351900d5dabc31599d89924eada674b9b8ff25
 TrustLevel : Official
 
 
+
+===== 2026-12-18 11:53:31 =====
+
+Name       : AlmaLinux-9.9-x86_64-minimal.iso
+OS         : AlmaLinux
+Version    : 9.9
+SHA256     : 0a0929bd4bbad481fe30066278aa66534a1d7a219a39c0495f0d51f82511bfd5
+TrustLevel : Official
+
+Name       : AlmaLinux-10.3-x86_64-minimal.iso
+OS         : AlmaLinux
+Version    : 10.3
+SHA256     : 3fa350594c8b3d8200b5bb4c7bda23a8e05607ea482a06f9cc862f6f477c4965
+TrustLevel : Official
+
+Name       : AlmaLinux-9.9-x86_64-boot.iso
+OS         : AlmaLinux
+Version    : 9.9
+SHA256     : b42da86274caabc56294ab9bc37d1bb8b2298fcf4304dca40c21d4cfb938f651
+TrustLevel : Official
+
+Name       : AlmaLinux-10.3-x86_64-boot.iso
+OS         : AlmaLinux
+Version    : 10.3
+SHA256     : d842df0dca98a3bf79c84cfcce49505ba7a7f56f03dcb02639b8377410154f4d
+TrustLevel : Official
+
+Name       : AlmaLinux-9.9-x86_64-dvd.iso
+OS         : AlmaLinux
+Version    : 9.9
+SHA256     : e591228288e323e1ca8939f07354d547419c384e3ec83ea5206c9cbe93a88478
+TrustLevel : Official
+
+Name       : AlmaLinux-10.3-x86_64-dvd.iso
+OS         : AlmaLinux
+Version    : 10.3
+SHA256     : f74ae9c4a8e7e3e70147534856ea276f71649d16c70b7d3ec80d0905a7b93982
+TrustLevel : Official
+
+Name       : FreeBSD-15.2-RELEASE-amd64-dvd1.iso
+OS         : FreeBsd
+Version    : 15.2
+SHA256     : 224d357070e6053642c089ac040ec11c0ba7c501851004b3cdb936b0a84ea61a
+TrustLevel : Official
+
+Name       : FreeBSD-15.2-RELEASE-amd64-bootonly.iso
+OS         : FreeBsd
+Version    : 15.2
+SHA256     : 2ca5341a068df0be1e5f29fccf558403799693eb7466da22bddceda223bd6415
+TrustLevel : Official
+
+Name       : FreeBSD-15.2-RELEASE-amd64-disc1.iso
+OS         : FreeBsd
+Version    : 15.2
+SHA256     : ca434b4ab155ac8d68938ef19bcbbda18041dd7b67e3c9ce2ffa5ac2d5185b7a
+TrustLevel : Official
+
+Name       : agama-installer.x86_64-24.0.0-Leap_16.1-Build60.2.iso
+OS         : openSUSE
+Version    : /16.1
+SHA256     : 4a7049d657ac08b54cfc6321a81aeeb043f562702fcde363037ec15bf0645093
+TrustLevel : Official
+
+Name       : nixos-graphical-26.11.2936.d33083e70a19-x86_64-linux.iso
+OS         : NixOS
+Version    : 26.11.2936.d33083e70a19
+SHA256     : 2cac7aedf01fb40486d83c8883f30ea495676c2f1095ff9fd151b8d25f5f6816
+TrustLevel : Official
+
+Name       : nixos-minimal-26.11.2936.d33083e70a19-x86_64-linux.iso
+OS         : NixOS
+Version    : 26.11.2936.d33083e70a19
+SHA256     : ebc594da24955dc96c7caa236c06f639f32a4158a95d8c426d5703b7fb063cd4
+TrustLevel : Official
+
+

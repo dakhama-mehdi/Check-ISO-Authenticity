@@ -953,6 +953,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-graphical-26.11.2936.d33083e70a19-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.2936.d33083e70a19",
+    "SHA256": "2cac7aedf01fb40486d83c8883f30ea495676c2f1095ff9fd151b8d25f5f6816",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "ubuntu-10.04.4-alternate-amd64.iso",
     "OS": "Ubuntu",
     "Version": "10.04.0",
