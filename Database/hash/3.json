@@ -237,6 +237,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-graphical-26.11.3145.278fc0985ac9-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.3145.278fc0985ac9",
+    "SHA256": "331a44c4875fa9604679e937d6aa7009d4e9c428c55cf1e59192b00c0012134b",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "CentOS-Stream-10-20260810.0-x86_64-dvd1.iso",
     "OS": "CentOS",
     "Version": "10-stream",
@@ -809,6 +816,13 @@
     "OS": "Debian",
     "Version": "10.12.0",
     "SHA256": "3cdec5aa9865a768434e4ad2b9fba0e8ca82fc297ceb4137518c53045d5d4af8",
+    "TrustLevel": "Official"
+  },
+  {
+    "Name": "nixos-minimal-26.11.3145.278fc0985ac9-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.3145.278fc0985ac9",
+    "SHA256": "3d00283f656aa9617b4352c0d18f61ee23670832a3ef9c7a52534445517c47bb",
     "TrustLevel": "Official"
   },
   {
