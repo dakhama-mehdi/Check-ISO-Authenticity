@@ -962,6 +962,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-graphical-26.11.3221.1fbe61b5b277-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.3221.1fbe61b5b277",
+    "SHA256": "9eda39050cafe22f9dbed1d3a71da730abff5d95469a5459d33071b5b29f6fa4",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "kali-linux-2022.1-installer-netinst-amd64.iso",
     "OS": "Kali",
     "Version": "kali-2022.1",

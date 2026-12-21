@@ -698,6 +698,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-minimal-26.11.3221.1fbe61b5b277-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.3221.1fbe61b5b277",
+    "SHA256": "a7f6ac0e498c54217e32f2f7a661a1eb5ee4722e907c45942a7832a8712a95ac",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "ubuntu-13.10-desktop-i386.iso",
     "OS": "Ubuntu",
     "Version": "13.10",
