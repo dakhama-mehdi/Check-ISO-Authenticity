@@ -243,12 +243,7 @@
   {
     "Name": "Fedora",
     "Url": "https://download.fedoraproject.org/pub/fedora/linux/releases/",
-    "Versions": [
-      42,
-      43,
-      44,
-      45
-    ]
+    "Versions": []
   },
   {
     "Name": "Linuxmint",
@@ -276,7 +271,6 @@
     "Versions": [
       "14.4",
       "14.5",
-      "15.0",
       "15.1",
       "15.2"
     ]
@@ -470,7 +464,7 @@
   {
     "Name": "NixOS",
     "Url": "https://nixos.org/download/",
-    "Versions": "26.11.3221.1fbe61b5b277"
+    "Versions": "26.11.3468.a70507a5bf7d"
   },
   {
     "Name": "zorinoS",

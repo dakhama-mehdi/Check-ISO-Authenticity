@@ -125,6 +125,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-minimal-26.11.3468.a70507a5bf7d-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.3468.a70507a5bf7d",
+    "SHA256": "0187f41bb375c8afe0d307d71a3e3ba5677f4526a4004a426328949abb706389",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "FreeBSD-10.1-RELEASE-amd64-bootonly.iso",
     "OS": "FreeBsd",
     "Version": "10.1",
