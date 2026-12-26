@@ -491,3 +491,6 @@
 2026-12-25 12:57:09 - Impossible d'acceder https://download.fedoraproject.org/pub/fedora/linux/releases/42/Workstation/x86_64/iso/)
 2026-12-25 12:57:11 - Impossible d'acceder https://download.fedoraproject.org/pub/fedora/linux/releases/42/Server/x86_64/iso/)
 2026-12-25 12:57:12 - Cannot download https://download.fedoraproject.org/pub/fedora/linux/releases/42/KDE/x86_64/iso/Fedora-KDE-42-1.1-x86_64-CHECKSUM - Exception calling "DownloadString" with "1" argument(s): "The remote server returned an error: (404) Not Found."
+2026-12-26 12:17:59 - Impossible d'acceder https://repo.almalinux.org/almalinux//8.9/isos/x86_64/)
+2026-12-26 12:18:00 - Cannot download https://mirror.stream.centos.org/10-stream//BaseOS/x86_64/iso/SHA256SUM - Exception calling "DownloadString" with "1" argument(s): "The remote server returned an error: (403) Forbidden."
+2026-12-26 12:18:00 - Cannot download https://mirror.stream.centos.org/9-stream//BaseOS/x86_64/iso/SHA256SUM - Exception calling "DownloadString" with "1" argument(s): "The remote server returned an error: (403) Forbidden."
