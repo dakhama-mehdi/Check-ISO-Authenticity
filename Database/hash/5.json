@@ -423,6 +423,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-graphical-26.11.3765.6aa7b2cef3e5-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.3765.6aa7b2cef3e5",
+    "SHA256": "5696ee9acf927d69bbcecac35cbc7bd9fea89e8e04ba0b3ee8f0942e3a383f03",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "archlinux-x86_64.iso",
     "OS": "Archlinux",
     "Version": "2026.03.01",
@@ -972,6 +979,13 @@
     "OS": "FreeBsd",
     "Version": "12.3",
     "SHA256": "5f0c10ff9af582c7fca90f65868702aa02e80f344c186f0bc75639a687d65641",
+    "TrustLevel": "Official"
+  },
+  {
+    "Name": "nixos-minimal-26.11.3765.6aa7b2cef3e5-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.3765.6aa7b2cef3e5",
+    "SHA256": "5f4f1d0107c0d8166b1f0bd0ab28d113c2d60446b196884125f8bf1a9668503b",
     "TrustLevel": "Official"
   },
   {
