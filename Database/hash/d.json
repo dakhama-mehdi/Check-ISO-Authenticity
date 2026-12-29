@@ -1155,6 +1155,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-graphical-26.11.3810.c0e0185d28c3-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.3810.c0e0185d28c3",
+    "SHA256": "defe5813e30769ebc58ac3071c34b7712bafa787b9c0143a40919da486f5eafa",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "debian-6.0.10-amd64-CD-44.iso",
     "OS": "Debian",
     "Version": "6.0.10",

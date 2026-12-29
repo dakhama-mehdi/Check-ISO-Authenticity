@@ -810,6 +810,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-minimal-26.11.3810.c0e0185d28c3-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.3810.c0e0185d28c3",
+    "SHA256": "5cd7ab5c9a3645ef0ebb0be60a3b5a5214ed32e88f047839312a6c7359e5fd04",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "kali-linux-2023.4-installer-arm64.iso",
     "OS": "Kali",
     "Version": "kali-2023.4",
