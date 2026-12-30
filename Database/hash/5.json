@@ -887,6 +887,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-graphical-26.11.3907.2b3e32f383b8-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.3907.2b3e32f383b8",
+    "SHA256": "5dcee8d5e1473513d1bd6dfd5f16a6a28fe40a0bed44236ebf0f7a23e1fe7c63",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "kali-linux-2023.2-installer-netinst-amd64.iso",
     "OS": "Kali",
     "Version": "kali-2023.2",

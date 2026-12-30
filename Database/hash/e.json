@@ -189,6 +189,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "nixos-minimal-26.11.3907.2b3e32f383b8-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.3907.2b3e32f383b8",
+    "SHA256": "e2f3c549a88d90f285f5fd63a2a05d3d2a67f1ae1892954342201d57e61aec28",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "debian-11.5.0-amd64-netinst.iso",
     "OS": "Debian",
     "Version": "11.5.0",

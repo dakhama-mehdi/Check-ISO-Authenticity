@@ -1938,3 +1938,15 @@ Name  Status  Versions
 NixOS Updated 26.11.3810.c0e0185d28c3
 
 
+
+===== 2026-12-30 13:32:51 =====
+
+Name      Status  Versions
+----      ------  --------
+AlmaLinux Updated 10.3, 8.9, 9.9
+FreeBsd   Updated 15.2
+OpenSuse  Updated /16.1
+CentOS    Updated 10-stream/, 9-stream/
+NixOS     Updated 26.11.3907.2b3e32f383b8
+
+
