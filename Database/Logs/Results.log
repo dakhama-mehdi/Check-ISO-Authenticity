@@ -23978,3 +23978,73 @@ SHA256     : e2f3c549a88d90f285f5fd63a2a05d3d2a67f1ae1892954342201d57e61aec28
 TrustLevel : Official
 
 
+
+===== 2026-12-31 13:47:36 =====
+
+Name       : kali-linux-2026.4-live-arm64.iso
+OS         : Kali
+Version    : kali-2026.4
+SHA256     : 2056cc27d995ea16cd9ce8924f6c5282ed2db117c267fb866eb8b6233bb6ec2b
+TrustLevel : Official
+
+Name       : kali-linux-2026.4-installer-everything-amd64.iso
+OS         : Kali
+Version    : kali-2026.4
+SHA256     : 456814f1425500932c934c8d2476cecdff85b73803461b1b6bee50fa0fe8dd42
+TrustLevel : Official
+
+Name       : kali-linux-2026.4-live-amd64.iso
+OS         : Kali
+Version    : kali-2026.4
+SHA256     : 4e0eaf7b2db2a4c229a4e1c67a4e8883374c596a5646fb013b2d776a50923600
+TrustLevel : Official
+
+Name       : kali-linux-2026.4-installer-arm64.iso
+OS         : Kali
+Version    : kali-2026.4
+SHA256     : 5a3119d57adec751e2ab017983ad1fa924e5369339ac20012d78665d81a67ddc
+TrustLevel : Official
+
+Name       : kali-linux-2026.4-installer-netinst-arm64.iso
+OS         : Kali
+Version    : kali-2026.4
+SHA256     : 7093eb60074304067c3e50a0b44dfea146970846b055355d9ed3348d7c266eda
+TrustLevel : Official
+
+Name       : kali-linux-2026.4-installer-purple-amd64.iso
+OS         : Kali
+Version    : kali-2026.4
+SHA256     : 7b9a47c79f755b5b62d57e8c8e445a226c6e54b66feaabd9cf3ef3d64cae7fc9
+TrustLevel : Official
+
+Name       : kali-linux-2026.4-installer-netinst-amd64.iso
+OS         : Kali
+Version    : kali-2026.4
+SHA256     : 8ea71439566a95a8eee88ee169ecef7e2b570c96d9298ee49a891c5256980006
+TrustLevel : Official
+
+Name       : kali-linux-2026.4-live-everything-amd64.iso
+OS         : Kali
+Version    : kali-2026.4
+SHA256     : a41cd47a266022abd40e0b8415e3a44ef7c384c886ac260b178a2585e182a9fe
+TrustLevel : Official
+
+Name       : kali-linux-2026.4-installer-amd64.iso
+OS         : Kali
+Version    : kali-2026.4
+SHA256     : d5adef136e9d94ab207dd4d12418907b839692ceb759516cd2eeb65bef7da56e
+TrustLevel : Official
+
+Name       : nixos-graphical-26.11.3996.02a9f7a576ed-x86_64-linux.iso
+OS         : NixOS
+Version    : 26.11.3996.02a9f7a576ed
+SHA256     : 4f00504acc413e68dbf56a012d5f11591ebc6ecf8614b1ceeef67d886d535413
+TrustLevel : Official
+
+Name       : nixos-minimal-26.11.3996.02a9f7a576ed-x86_64-linux.iso
+OS         : NixOS
+Version    : 26.11.3996.02a9f7a576ed
+SHA256     : cb789bf4d88490d96b3c61b33f78bd3720572b619339e8db5a84d0c67fbdda4e
+TrustLevel : Official
+
+

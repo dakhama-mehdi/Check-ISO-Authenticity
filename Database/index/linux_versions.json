@@ -58,7 +58,8 @@
       "kali-2025.4/",
       "kali-2026.1/",
       "kali-2026.2/",
-      "kali-2026.3/"
+      "kali-2026.3/",
+      "kali-2026.4/"
     ]
   },
   {
@@ -469,7 +470,7 @@
   {
     "Name": "NixOS",
     "Url": "https://nixos.org/download/",
-    "Versions": "26.11.3907.2b3e32f383b8"
+    "Versions": "26.11.3996.02a9f7a576ed"
   },
   {
     "Name": "zorinoS",

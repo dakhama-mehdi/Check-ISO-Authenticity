@@ -35,6 +35,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "kali-linux-2026.4-installer-netinst-arm64.iso",
+    "OS": "Kali",
+    "Version": "kali-2026.4",
+    "SHA256": "7093eb60074304067c3e50a0b44dfea146970846b055355d9ed3348d7c266eda",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "debian-8.11.1-amd64-CD-11.iso",
     "OS": "Debian",
     "Version": "8.11.1",
@@ -967,6 +974,13 @@
     "OS": "Debian",
     "Version": "7.11.0",
     "SHA256": "7b907aea429017b602f36a4d14daaa9891a0c4fa3d1de18064d8ce41bfc9f30a",
+    "TrustLevel": "Official"
+  },
+  {
+    "Name": "kali-linux-2026.4-installer-purple-amd64.iso",
+    "OS": "Kali",
+    "Version": "kali-2026.4",
+    "SHA256": "7b9a47c79f755b5b62d57e8c8e445a226c6e54b66feaabd9cf3ef3d64cae7fc9",
     "TrustLevel": "Official"
   },
   {

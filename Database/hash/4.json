@@ -333,6 +333,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "kali-linux-2026.4-installer-everything-amd64.iso",
+    "OS": "Kali",
+    "Version": "kali-2026.4",
+    "SHA256": "456814f1425500932c934c8d2476cecdff85b73803461b1b6bee50fa0fe8dd42",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "OracleLinux-R8-U5-x86_64-dvd.iso",
     "OS": "Oraclelinux",
     "Version": "8.5",
@@ -983,6 +990,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "kali-linux-2026.4-live-amd64.iso",
+    "OS": "Kali",
+    "Version": "kali-2026.4",
+    "SHA256": "4e0eaf7b2db2a4c229a4e1c67a4e8883374c596a5646fb013b2d776a50923600",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "debian-7.2.0-amd64-CD-57.iso",
     "OS": "Debian",
     "Version": "7.2.0",
@@ -1027,6 +1041,13 @@
     "OS": "Rocky_Vault",
     "Version": "8.5",
     "SHA256": "4eb2ae6b06876205f2209e4504110fe4115b37540c21ecfbbc0ebc11084cb779",
+    "TrustLevel": "Official"
+  },
+  {
+    "Name": "nixos-graphical-26.11.3996.02a9f7a576ed-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.3996.02a9f7a576ed",
+    "SHA256": "4f00504acc413e68dbf56a012d5f11591ebc6ecf8614b1ceeef67d886d535413",
     "TrustLevel": "Official"
   },
   {

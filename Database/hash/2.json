@@ -49,6 +49,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "kali-linux-2026.4-live-arm64.iso",
+    "OS": "Kali",
+    "Version": "kali-2026.4",
+    "SHA256": "2056cc27d995ea16cd9ce8924f6c5282ed2db117c267fb866eb8b6233bb6ec2b",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "FreeBSD-15.1-RC2-amd64-disc1.iso",
     "OS": "FreeBsd",
     "Version": "15.1",

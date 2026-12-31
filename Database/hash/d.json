@@ -452,6 +452,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "kali-linux-2026.4-installer-amd64.iso",
+    "OS": "Kali",
+    "Version": "kali-2026.4",
+    "SHA256": "d5adef136e9d94ab207dd4d12418907b839692ceb759516cd2eeb65bef7da56e",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "debian-mac-8.7.0-amd64-netinst.iso",
     "OS": "Debian",
     "Version": "8.7.0",

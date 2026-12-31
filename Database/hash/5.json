@@ -645,6 +645,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "kali-linux-2026.4-installer-arm64.iso",
+    "OS": "Kali",
+    "Version": "kali-2026.4",
+    "SHA256": "5a3119d57adec751e2ab017983ad1fa924e5369339ac20012d78665d81a67ddc",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "FreeBSD-9.3-RELEASE-amd64-disc1.iso",
     "OS": "FreeBsd",
     "Version": "9.3",

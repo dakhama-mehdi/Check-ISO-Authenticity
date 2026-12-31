@@ -957,6 +957,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "kali-linux-2026.4-installer-netinst-amd64.iso",
+    "OS": "Kali",
+    "Version": "kali-2026.4",
+    "SHA256": "8ea71439566a95a8eee88ee169ecef7e2b570c96d9298ee49a891c5256980006",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "Zorin-OS-17.1-Core-64-bit.iso",
     "OS": "Zorin_OS",
     "Version": "17",

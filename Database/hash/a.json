@@ -367,6 +367,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "kali-linux-2026.4-live-everything-amd64.iso",
+    "OS": "Kali",
+    "Version": "kali-2026.4",
+    "SHA256": "a41cd47a266022abd40e0b8415e3a44ef7c384c886ac260b178a2585e182a9fe",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "ubuntu-22.04.3-desktop-amd64.iso",
     "OS": "Ubuntu",
     "Version": "22.04.2",
