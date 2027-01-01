@@ -518,6 +518,13 @@
     "TrustLevel": "PublicIndex"
   },
   {
+    "Name": "nixos-minimal-26.11.4395.32495c760d5d-x86_64-linux.iso",
+    "OS": "NixOS",
+    "Version": "26.11.4395.32495c760d5d",
+    "SHA256": "9862302471556e51bd09bd749eaff8bb39319f6a792c796f2414c324579b9812",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "Zorin-OS-18-Core-64-bit.iso",
     "OS": "Zorin_OS",
     "Version": "18",

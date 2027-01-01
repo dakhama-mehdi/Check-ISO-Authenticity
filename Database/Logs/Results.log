@@ -24048,3 +24048,25 @@ SHA256     : cb789bf4d88490d96b3c61b33f78bd3720572b619339e8db5a84d0c67fbdda4e
 TrustLevel : Official
 
 
+
+===== 2027-01-01 14:22:59 =====
+
+Name       : archlinux-2027.01.01-x86_64.iso
+OS         : Archlinux
+Version    : 2027.01.01
+SHA256     : 547b948ae235907e03254296f60d44e6f5ffc06ce029b0f902d688c4828d9496
+TrustLevel : Official
+
+Name       : nixos-graphical-26.11.4395.32495c760d5d-x86_64-linux.iso
+OS         : NixOS
+Version    : 26.11.4395.32495c760d5d
+SHA256     : 26c69e0070ee8860406cf9be4deec0259addae013d11e8e4fe44e33ce0c8a9b5
+TrustLevel : Official
+
+Name       : nixos-minimal-26.11.4395.32495c760d5d-x86_64-linux.iso
+OS         : NixOS
+Version    : 26.11.4395.32495c760d5d
+SHA256     : 9862302471556e51bd09bd749eaff8bb39319f6a792c796f2414c324579b9812
+TrustLevel : Official
+
+

@@ -242,6 +242,13 @@
     "TrustLevel": "Official"
   },
   {
+    "Name": "archlinux-2027.01.01-x86_64.iso",
+    "OS": "Archlinux",
+    "Version": "2027.01.01",
+    "SHA256": "547b948ae235907e03254296f60d44e6f5ffc06ce029b0f902d688c4828d9496",
+    "TrustLevel": "Official"
+  },
+  {
     "Name": "nixos-minimal-26.05.1947.a0374025a863-x86_64-linux.iso",
     "OS": "NixOS",
     "Version": "26.05.1947.a0374025a863",
